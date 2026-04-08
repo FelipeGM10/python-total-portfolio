@@ -1,0 +1,19 @@
+# Dependencias utilizadas por los proyectos destacados del portafolio.
+# No todos los proyectos requieren todas estas librerias.
+
+beautifulsoup4
+requests
+lxml
+pygame
+pyttsx3
+SpeechRecognition
+PyAudio
+pywhatkit
+yfinance
+pyjokes
+wikipedia
+opencv-python
+face-recognition
+numpy
+send2trash
+Django==4.1.5

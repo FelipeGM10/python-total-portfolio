@@ -1,0 +1,1 @@
+print('Tu cerveza se llamará: \n' + '" ' + input('Cuál es el nombre de tu mascota? ') + input('Cuál es tu constelación favorita? ') + ' " \nFelicidades! Mucho éxito!!')

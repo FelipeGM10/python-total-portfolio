@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Editors and IDEs
+.idea/
+**/.idea/
+.vscode/
+*.iml
+
+# Virtual environments
+.venv/
+**/.venv/
+env/
+venv/
+**/web/
+
+# Python cache and tooling
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Build artifacts
+build/
+dist/
+**/build/
+**/dist/
+*.app/
+
+# Local databases
+*.sqlite3
+
+# Generated archives
+*.zip
